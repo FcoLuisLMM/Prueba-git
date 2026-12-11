@@ -3,14 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Inicio | Tuna CSydC</title>
+<meta name="description" content="Tuna de Ciencias Sociales y de la Comunicación de Jerez de la Frontera: historia, eventos, certámenes y contacto.">
+<title>Tuna de Ciencias Sociales y de la Comunicación | Jerez</title>
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 <header>
-<div class="cab">
-<h1>Tuna de Ciencias Sociales y de la Comunicación</h1>
-<p>¡Bienvenido! Somos la tuna de Jerez de la Frontera. Aquí encontrarás nuestra historia, los certámenes a los que hemos ido y cómo contactar con nosotros.</p>
+<div class="cabecera">
+<a class="marca" href="index.html" aria-label="Inicio Tuna CSyC">
+<span class="monograma" aria-hidden="true">CS</span>
+<span>Tuna CSyC <small>Jerez de la Frontera</small></span>
+</a>
 <nav aria-label="Principal">
 <ul>
 <li><a href="index.html" aria-current="page">Inicio</a></li>
@@ -22,30 +25,60 @@
 </div>
 </header>
 <main>
-<section>
-<h2>Quiénes somos</h2>
-
-
-<p>Nosotros somos La Tuna de Ciencias Sociales y de la Comunicación de Jerez de la Frontera, donde reside la tuna de la escuela universitaria de empresariales, se refundó el 11 de noviembre de 2022, con el apoyo de la Tuna de Peritos de Algeciras como padrinos. Esta tuna universitaria surgió con el objetivo de transmitir la rica y centenaria tradición del negro menester a los estudiantes de su facultad, luciendo con orgullo las becas de colores azul y naranja que representan a su institución. En su escudo, portan símbolos que reflejan cada uno de los cuatro grados que se imparten en la facultad.</p>
-<p>La Tuna de Ciencias Sociales y de la Comunicación de Jerez de la Frontera es más que una agrupación musical; somos una familia unida por el amor a la música, la tradición y la camaradería. A través de nuestras actividades, tanto dentro como fuera de Jerez, continuamos fortaleciendo los lazos de amistad y colaboración que son la esencia misma del espíritu de la tuna. Con cada canción, cada certamen y cada evento, reafirmamos nuestro compromiso con la cultura y el deseo de compartirla con el mundo.</p>
-</section>
-<figure>
-<img src="img/imgTuna.jpg">
+<section class="hero" aria-labelledby="titulo-principal">
+<div class="hero-contenido">
+<p class="eyebrow">Tradición universitaria desde Jerez</p>
+<h1 id="titulo-principal">Tuna de Ciencias Sociales y de la Comunicación</h1>
+<p class="lead">Música, amistad y orgullo universitario. Somos una agrupación de tunos y tunas vinculada al campus de Jerez de la Frontera.</p>
+<div class="acciones">
+<a class="boton boton-primario" href="pagina2.html">Conoce nuestra historia</a>
+<a class="boton boton-secundario" href="pagina3.html">Contacta con nosotros</a>
+</div>
+</div>
+<figure class="hero-foto">
+<img src="img/imgTuna.jpg" alt="Miembros de la Tuna de Ciencias Sociales y de la Comunicación en un evento">
 </figure>
-<section>
-<h2>Qué encontrarás</h2>
-<p>Un divertido grupo de amigos que vivimos aventuras a diario, tanto si estás interesado en conocer este mundo y probar cosas nuevas, como si quieres de nuestra participación en cualquier evento, nuestros canales de comunicación están abiertos.</p>
-<ul>
-<li><a href="pagina2.html">Información</a>: nuestra historia y quiénes formamos la tuna.</li>
-<li><a href="eventos.html">Eventos</a>: certámenes y actuaciones.</li>
-<li><a href="pagina3.html">Contactos</a>: cómo escribirnos para contratarnos.</li>
-</ul>
+</section>
 
+<section class="presentacion" aria-labelledby="titulo-quienes">
+<div class="encabezado-seccion">
+<p class="eyebrow">Quiénes somos</p>
+<h2 id="titulo-quienes">Una familia con alma tunante</h2>
+</div>
+<div class="texto-presentacion">
+<p>La Tuna de Ciencias Sociales y de la Comunicación se refundó el <strong>11 de noviembre de 2022</strong> en Jerez de la Frontera, con el apoyo de la Tuna de Peritos de Algeciras como tuna madrina.</p>
+<p>Su objetivo es dar continuidad a la tradición del «negro menester» y acercarla a los estudiantes de los estudios sociales y comunicativos del campus. Los colores azul y naranja forman parte de su identidad, visibles en las becas que lucen sus miembros.</p>
+</div>
+</section>
 
+<section class="destacados" aria-label="Información destacada">
+<article class="tarjeta">
+<span class="numero">2022</span>
+<h3>Nuestra refundación</h3>
+<p>Comenzamos una nueva etapa universitaria con ilusión, compromiso y el apoyo de nuestra tuna madrina.</p>
+</article>
+<article class="tarjeta">
+<span class="numero">Jerez</span>
+<h3>Casa compartida</h3>
+<p>Una agrupación abierta a las personas que quieren vivir la música, los viajes y la amistad desde el campus.</p>
+</article>
+<article class="tarjeta">
+<span class="numero">Azul y naranja</span>
+<h3>Nuestra identidad</h3>
+<p>Becas, símbolos y tradiciones que representan a la facultad y a las cuatro titulaciones que la integran.</p>
+</article>
+</section>
+
+<section class="llamada" aria-labelledby="titulo-llamada">
+<div>
+<p class="eyebrow">La tuna te espera</p>
+<h2 id="titulo-llamada">¿Quieres conocernos o invitarnos?</h2>
+</div>
+<a class="boton boton-claro" href="eventos.html">Ver actuaciones y certámenes</a>
 </section>
 </main>
 <footer>
-<p>&copy; 2026 Tuna de Ciencias Sociales y de la Comunicación · Jerez de la Frontera</p>
+<p>&copy; 2026 Tuna de Ciencias Sociales y de la Comunicación <span>· Jerez de la Frontera</span></p>
 </footer>
 </body>
 </html>
